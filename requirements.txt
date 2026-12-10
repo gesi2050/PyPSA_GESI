@@ -1,0 +1,23 @@
+# PyPSA_GESI — Python 3.10 기준 (검증 환경: conda env "pypsa_env")
+pypsa==0.31.1
+linopy==0.4.0
+pandas>=2.0,<2.4
+numpy>=1.26,<2.0
+xarray>=2024.6
+openpyxl>=3.1
+matplotlib>=3.8
+plotly>=5.20
+networkx>=3.2
+
+# 지도 시각화 (선택: 없으면 지도만 생략되고 분석은 정상 진행)
+geopandas>=0.14
+shapely>=2.0
+pyproj>=3.6
+contextily>=1.5
+
+# 솔버: HiGHS(무료) 기본 포함. CPLEX 는 별도 라이선스 필요
+highspy>=1.7
+# cplex>=22.1   # conda install -c ibmdecisionoptimization cplex
+
+# exe 빌드 시에만 필요
+# pyinstaller>=6.0
